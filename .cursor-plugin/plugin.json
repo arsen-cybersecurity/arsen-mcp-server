@@ -8,6 +8,6 @@
   "repository": "https://github.com/arsen-cybersecurity/arsen-mcp-server",
   "license": "Apache-2.0",
   "keywords": ["arsen", "mcp", "human-risk-management", "social-engineering"],
-  "logo": "assets/arsen-mark.svg",
+  "logo": "assets/arsen-mark.png",
   "mcpServers": "./.mcp.json"
 }
