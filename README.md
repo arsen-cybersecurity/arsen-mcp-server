@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/arsen-mark.svg" alt="Arsen" width="64" height="64">
+  <img src="assets/arsen-mark.png" alt="Arsen" width="64" height="64">
 
   # Arsen MCP
 
